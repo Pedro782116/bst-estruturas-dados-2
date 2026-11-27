@@ -8,7 +8,7 @@ Trabalho da disciplina **Estruturas de Dados 2**, **Unipê**, ministrada pelo **
 - Victor Edgar
 
 ## Link do Vídeo
-- YouTube: [COLAR_LINK_DO_VIDEO_AQUI]
+- YouTube: https://youtu.be/UwvFPTZzFAc?si=nZm40-tgI4gSD_3-
 
 ## Como Compilar e Executar
 
